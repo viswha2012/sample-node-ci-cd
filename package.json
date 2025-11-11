@@ -1,0 +1,13 @@
+{
+  "name": "sample-node-ci-cd",
+  "version": "1.0.0",
+  "description": "Simple Express app for CI/CD demo",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
